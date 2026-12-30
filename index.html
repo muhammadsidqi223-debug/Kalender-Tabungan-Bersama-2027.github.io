@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KALENDER TABUNGAN BERSAMA 2027</title>
+<style>
+:root{--cream:#fffaf5;--pink:#f7dfe7;--pink2:#e9b9ca;--brown:#76594f;--brown2:#a88778;--ink:#493a36;--white:#fff;--green:#3b8b6b;--red:#b85a62;--line:#eadbd4;--shadow:0 8px 26px rgba(110,77,68,.08)}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fffaf5,#fff2f6);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{text-align:center;padding:30px 16px 22px;background:rgba(255,255,255,.7);border-bottom:1px solid var(--line)}
+h1{margin:0;color:var(--brown);font-family:Georgia,serif;font-size:clamp(24px,4vw,38px);letter-spacing:.04em}header h2{font-size:13px;letter-spacing:.2em;color:var(--brown2);margin:12px 0}header p{margin:7px 0;font-size:14px}.dedication{color:#bd7893;font-family:Georgia,serif;font-style:italic}
+main{max-width:1200px;margin:auto;padding:20px 14px 50px}.syncbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 15px;margin-bottom:18px;box-shadow:var(--shadow)}.status{font-size:13px;display:flex;align-items:center;gap:7px}.dot{width:9px;height:9px;border-radius:50%;background:#d0a36d}.dot.ok{background:var(--green)}.dot.bad{background:var(--red)}button,.btn{border:0;border-radius:10px;padding:10px 14px;background:var(--pink);color:var(--brown);font-weight:650;cursor:pointer}button:hover{filter:brightness(.97)}button.primary{background:var(--brown);color:#fff}button.light{background:#fff;border:1px solid var(--line)}button.danger{background:#fff5f6;border:1px solid #ecc7cb;color:var(--red)}button:disabled{opacity:.55;cursor:not-allowed}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:var(--shadow)}.card h3{margin:0 0 12px;color:var(--brown);font-size:16px}.big{font-size:clamp(22px,3vw,30px);font-weight:750;margin:4px 0 10px}.muted{color:#9a8278;font-size:12px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px}.stats strong{display:block;margin-top:3px}.progress{height:9px;background:#f3e8e5;border-radius:20px;overflow:hidden;margin:12px 0 7px}.progress span{height:100%;display:block;background:linear-gradient(90deg,#dca9bf,#b8879b);width:0%;transition:width .25s}
+.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:16px;margin:18px 0;box-shadow:var(--shadow)}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.panelhead h3{margin:0;color:var(--brown)}.monthnav{display:flex;gap:7px;align-items:center}.monthnav select{padding:9px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin-top:15px}.weekday{text-align:center;font-size:12px;font-weight:700;color:var(--brown2);padding:7px 2px}.day{min-height:125px;border:1px solid var(--line);border-radius:11px;padding:8px;background:#fffdfc}.day.empty{background:transparent;border:0}.daynum{font-weight:800;font-size:14px;color:var(--brown);margin-bottom:6px}.day.today{outline:2px solid var(--pink2)}.checkrow{display:flex;gap:5px;align-items:flex-start;font-size:10px;line-height:1.3;margin:7px 0;color:#715d55}.checkrow input{accent-color:#bd7893;margin:1px 0 0;flex-shrink:0}.checkrow label{cursor:pointer}.amount{display:block;color:#9a8278;font-size:10px;margin-left:15px}.done{color:var(--green);font-weight:700}.pending{color:#ad9286}.summarygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}.mini{background:#fff7fa;border:1px solid var(--line);padding:12px;border-radius:12px}.mini span{font-size:12px;color:#9a8278}.mini strong{display:block;font-size:19px;margin-top:5px}.history-controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.history-controls select{padding:9px;border:1px solid var(--line);border-radius:9px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--brown);background:#fff7fa}.settings{display:grid;grid-template-columns:1fr 1fr;gap:12px}.settings label{font-size:12px;color:#8b7166;display:block;margin-bottom:5px}.settings input{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:#fff}.settings .wide{grid-column:1/-1}.btnrow{display:flex;gap:8px;flex-wrap:wrap}.hint{font-size:12px;line-height:1.6;color:#8b7166}.notice{background:#fff7e8;border:1px solid #f0dfbd;border-radius:10px;padding:10px;font-size:12px;margin-top:10px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#5c473f;color:#fff;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);display:none;z-index:10}
+footer{text-align:center;color:#9a8278;font-size:12px;padding:20px}
+@media(max-width:850px){.cards{grid-template-columns:1fr 1fr}.cards .card:last-child{grid-column:1/-1}.summarygrid{grid-template-columns:1fr 1fr}.day{min-height:112px;padding:5px}.checkrow{font-size:9px}.amount{font-size:9px}}
+@media(max-width:560px){main{padding:12px 8px 35px}.cards{grid-template-columns:1fr}.cards .card:last-child{grid-column:auto}.calendar{gap:3px}.weekday{font-size:10px}.day{min-height:105px;border-radius:7px;padding:4px 3px}.daynum{font-size:12px}.checkrow{gap:2px;font-size:8px;margin:5px 0}.checkrow input{width:12px;height:12px}.amount{font-size:8px;margin-left:12px}.panel{padding:11px}.summarygrid{grid-template-columns:1fr 1fr}.settings{grid-template-columns:1fr}.settings .wide{grid-column:auto}.syncbar{padding:10px}}
+
+/* Premium edition */
+body{background:radial-gradient(circle at 8% 4%,#ffeaf2 0,transparent 25%),radial-gradient(circle at 95% 12%,#f8e9dc 0,transparent 28%),linear-gradient(135deg,#fffaf6,#fff1f6)}
+header{position:relative;overflow:hidden;background:linear-gradient(130deg,rgba(255,255,255,.92),rgba(255,242,247,.9))}
+header:after{content:"♡  ♥  ♡";position:absolute;right:4%;top:14%;font-size:clamp(28px,5vw,60px);letter-spacing:14px;color:#e7b7ca;opacity:.38;animation:floatHearts 5s ease-in-out infinite;pointer-events:none}
+@keyframes floatHearts{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-13px) rotate(5deg)}}
+h1{background:linear-gradient(90deg,#8b6257,#c17b98,#8b6257);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card,.panel,.syncbar{box-shadow:0 12px 32px rgba(128,88,101,.09);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 35px rgba(128,88,101,.13)}
+button{transition:transform .15s,filter .15s,box-shadow .15s}button:active{transform:scale(.97)}
+.day{transition:background .18s,border-color .18s}.day:hover{background:#fff6fa;border-color:#e3b8c9}
+.checkrow input{width:15px;height:15px}
+.profilebar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.profilepill{background:#fff7fa;border:1px solid #ecd5df;border-radius:999px;padding:7px 12px;font-size:12px;color:#8b6257}
+.loginveil{position:fixed;inset:0;background:rgba(74,50,48,.36);backdrop-filter:blur(7px);display:flex;align-items:center;justify-content:center;padding:18px;z-index:20}
+.loginbox{width:min(420px,100%);background:#fffaf7;border:1px solid #eadbd4;border-radius:22px;padding:25px;text-align:center;box-shadow:0 20px 70px rgba(60,30,40,.25)}
+.loginbox h2{font-family:Georgia,serif;color:#8b6257;margin:8px 0}.loginbox p{color:#9a8278;font-size:13px;line-height:1.6}.loginbox .profiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.profilebtn{padding:15px 8px;border:1px solid #ead2dd;background:#fff0f6;border-radius:13px;color:#805b66;font-weight:700}.profilebtn span{display:block;font-size:22px;margin-bottom:5px}.loginbox .small{font-size:11px}
+
+</style>
+</head>
+<body>
+<header>
+<h1>DREAM TOGETHER, SAVE TOGETHER ♡</h1>
+<h2>KALENDER TABUNGAN BERSAMA 2027</h2>
+<p><em>“Sedikit demi sedikit, lama-lama jadi tujuan besar!”</em></p>
+<p class="dedication">Ineu Nizma Miladia ♡</p>
+<p class="muted">Setiap langkah kecil hari ini mendekatkan kita pada impian esok hari.</p>
+</header>
+<main>
+<div class="syncbar">
+<div class="status"><span id="statusDot" class="dot"></span><span id="statusText">Belum tersambung — atur koneksi terlebih dahulu</span></div>
+<div class="profilebar"><span class="profilepill" id="activeProfile">♡ Profil: belum dipilih</span><button class="light" id="switchProfile">Ganti profil</button><button class="light" id="refreshBtn">⟳ Sinkronisasi ulang</button> <button class="primary" onclick="document.getElementById('settingsPanel').scrollIntoView({behavior:'smooth'})">Pengaturan koneksi</button></div>
+</div>
+<section class="cards">
+<div class="card"><h3>♡ Tabungan Ineu</h3><div class="big" id="ineuTotal">Rp0</div><div class="stats"><div>Target tahunan<strong>Rp5.475.000</strong></div><div>Sisa target<strong id="ineuLeft">Rp5.475.000</strong></div></div><div class="progress"><span id="ineuProgress"></span></div><div class="muted" id="ineuPct">0% tercapai</div></div>
+<div class="card"><h3>♡ Tabungan Saya</h3><div class="big" id="meTotal">Rp0</div><div class="stats"><div>Target tahunan<strong>Rp9.905.000</strong></div><div>Sisa target<strong id="meLeft">Rp9.905.000</strong></div></div><div class="progress"><span id="meProgress"></span></div><div class="muted" id="mePct">0% tercapai</div></div>
+<div class="card"><h3>♡ Tabungan Bersama</h3><div class="big" id="allTotal">Rp0</div><div class="stats"><div>Target bersama<strong>Rp15.380.000</strong></div><div>Sisa target<strong id="allLeft">Rp15.380.000</strong></div></div><div class="progress"><span id="allProgress"></span></div><div class="muted" id="allPct">0% tercapai</div></div>
+</section>
+<section class="panel">
+<div class="panelhead"><h3>Kalender Tabungan ♡</h3><div class="monthnav"><button class="light" id="prev">‹</button><select id="monthSelect"></select><button class="light" id="next">›</button></div></div>
+<div class="calendar" id="calendar"></div>
+<div class="hint">Centang tabungan setelah benar-benar menyisihkan uang. Perubahan baru dianggap berhasil setelah server mengonfirmasi penyimpanan.</div>
+</section>
+<section class="panel"><div class="panelhead"><h3>Ringkasan Bulanan</h3><span class="muted" id="monthLabel"></span></div>
+<div class="summarygrid">
+<div class="mini"><span>Tabungan Ineu</span><strong id="mIneu">Rp0</strong></div><div class="mini"><span>Tabungan Saya</span><strong id="mMe">Rp0</strong></div><div class="mini"><span>Total bersama</span><strong id="mAll">Rp0</strong></div><div class="mini"><span>Hari sudah menabung</span><strong id="mDone">0</strong></div><div class="mini"><span>Hari belum menabung</span><strong id="mPending">0</strong></div><div class="mini"><span>Centang tersimpan</span><strong id="mChecks">0</strong></div></div></section>
+<section class="panel"><div class="panelhead"><h3>Riwayat Tabungan</h3></div>
+<div class="history-controls"><select id="historyUser"><option value="all">Semua pengguna</option><option value="ineu">Ineu Nizma Miladia</option><option value="me">Saya</option></select><select id="historyMonth"><option value="all">Semua bulan</option></select><button class="light" id="historyRefresh">Perbarui riwayat</button></div>
+<div class="tablewrap"><table><thead><tr><th>Pengguna</th><th>Tanggal</th><th>Nominal</th><th>Waktu update</th></tr></thead><tbody id="historyBody"><tr><td colspan="4">Riwayat akan muncul setelah koneksi berhasil.</td></tr></tbody></table></div></section>
+<section class="panel" id="settingsPanel"><div class="panelhead"><h3>Pengaturan Koneksi ♡</h3></div>
+<div class="settings"><div class="wide"><label>URL Google Apps Script Web App</label><input id="apiUrl" placeholder="https://script.google.com/macros/s/...../exec"></div><div><label>Kode akses bersama</label><input id="accessCode" type="password" placeholder="Masukkan kode akses"></div><div><label>Polling otomatis</label><input value="Setiap 5 detik" disabled></div><div class="wide"><div class="btnrow"><button class="primary" id="saveSettings">Simpan pengaturan & tes koneksi</button> <button class="light" id="testBtn">Tes koneksi</button> <button class="danger" id="resetSettings">Hapus / reset koneksi</button></div></div></div>
+<div class="notice">Gunakan URL deployment dan kode akses yang sama di kedua perangkat. Kode akses disimpan pada browser perangkat masing-masing; jangan bagikan URL atau kode akses secara publik. Endpoint Apps Script memakai kode akses sederhana, bukan autentikasi akun Google.</div>
+<p class="hint"><strong>Petunjuk singkat:</strong> Buat Google Sheet → Extensions / Ekstensi → Apps Script → tempel kode backend → simpan → Deploy sebagai Web app (Execute as: Me, Who has access: Anyone) → salin URL /exec ke kolom di atas. Pastikan kode akses di Apps Script dan website sama. Ulangi pengaturan di perangkat kedua.</p>
+</section>
+</main>
+<footer>Disusun dengan cinta dan konsistensi ♡ • Tahun 2027</footer><div class="toast" id="toast"></div>
+
+<div class="loginveil" id="profileGate">
+  <div class="loginbox">
+    <div style="font-size:38px;color:#c17b98">♡</div>
+    <h2>DREAM TOGETHER</h2>
+    <p>Kalian berdua sedang membangun satu impian. Pilih profil untuk membuka kalender tabungan bersama.</p>
+    <div class="profiles">
+      <button class="profilebtn" onclick="chooseProfile('ineu')"><span>🌷</span>Ineu Nizma Miladia</button>
+      <button class="profilebtn" onclick="chooseProfile('me')"><span>🤎</span>Saya / Pasangan</button>
+    </div>
+    <p class="small">Pemilihan profil hanya untuk penanda tampilan. Data bersama tersimpan di Google Sheets. Untuk keamanan akun yang sesungguhnya, gunakan backend dengan login individual.</p>
+  </div>
+</div>
+
+<script>
+const STORAGE_KEYS={url:"tabungan2027_api_url",code:"tabungan2027_access_code",profile:"tabungan2027_profile"};
+let selectedProfile="";
+function applyProfileUI(profile){selectedProfile=profile||"";if(selectedProfile==="ineu"||selectedProfile==="me"){document.getElementById("profileGate").style.display="none";document.getElementById("activeProfile").textContent="♡ Profil: "+(selectedProfile==="ineu"?"Ineu Nizma Miladia":"Saya / Pasangan");}else{document.getElementById("activeProfile").textContent="♡ Profil: belum dipilih";}}
+function chooseProfile(profile){try{localStorage.setItem(STORAGE_KEYS.profile,profile)}catch(_){}applyProfileUI(profile);}
+const USERS={ineu:{name:"Ineu Nizma Miladia",target:5475000},me:{name:"Saya",target:9905000}};
+const MONTHS=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+const WEEK=["Min","Sen","Sel","Rab","Kam","Jum","Sab"];
+let currentMonth=0, data={}, history=[], busy=false, lastSync=0;
+const $=id=>document.getElementById(id), rupiah=n=>"Rp"+Number(n||0).toLocaleString("id-ID"), dateKey=(y,m,d)=>`${y}-${String(m+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
+function amount(user,date){if(user==="ineu")return 15000;let day=new Date(date+"T12:00:00").getDay();return day===0?40000:25000}
+function setStatus(txt,type=""){ $("statusText").textContent=txt;$("statusDot").className="dot "+type}
+function toast(t){$("toast").textContent=t;$("toast").style.display="block";setTimeout(()=>$("toast").style.display="none",2600)}
+function percent(v,t){return Math.min(100,Math.round(v/t*100))}
+function renderDashboard(){let a=0,b=0;Object.entries(data).forEach(([date,v])=>{if(v.ineu)a+=15000;if(v.me)b+=amount("me",date)});let all=a+b;
+$("ineuTotal").textContent=rupiah(a);$("ineuLeft").textContent=rupiah(Math.max(0,USERS.ineu.target-a));$("ineuProgress").style.width=percent(a,USERS.ineu.target)+"%";$("ineuPct").textContent=percent(a,USERS.ineu.target)+"% tercapai";
+$("meTotal").textContent=rupiah(b);$("meLeft").textContent=rupiah(Math.max(0,USERS.me.target-b));$("meProgress").style.width=percent(b,USERS.me.target)+"%";$("mePct").textContent=percent(b,USERS.me.target)+"% tercapai";
+$("allTotal").textContent=rupiah(all);$("allLeft").textContent=rupiah(Math.max(0,15380000-all));$("allProgress").style.width=percent(all,15380000)+"%";$("allPct").textContent=percent(all,15380000)+"% tercapai";renderMonthSummary()}
+function renderCalendar(){let el=$("calendar");el.innerHTML="";WEEK.forEach(w=>{let x=document.createElement("div");x.className="weekday";x.textContent=w;el.appendChild(x)});
+let year=2027,first=new Date(year,currentMonth,1).getDay(),days=new Date(year,currentMonth+1,0).getDate();for(let i=0;i<first;i++){let e=document.createElement("div");e.className="day empty";el.appendChild(e)}
+for(let d=1;d<=days;d++){let key=dateKey(year,currentMonth,d),v=data[key]||{},box=document.createElement("div");box.className="day";box.innerHTML=`<div class="daynum">${d}</div>`;
+["ineu","me"].forEach(u=>{let checked=!!v[u],nom=amount(u,key),row=document.createElement("div");row.className="checkrow";let input=document.createElement("input");input.type="checkbox";input.checked=checked;input.disabled=busy;input.id=`${u}-${key}`;input.addEventListener("change",()=>saveCheck(key,u,input.checked,input));let label=document.createElement("label");label.htmlFor=input.id;label.innerHTML=(u==="ineu"?"Ineu":"Saya")+`<span class="amount">${rupiah(nom)}</span><span class="${checked?"done":"pending"}">${checked?"✓ Tersimpan":"Belum"}</span>`;row.append(input,label);box.appendChild(row)});el.appendChild(box)}
+$("monthLabel").textContent=MONTHS[currentMonth]+" 2027"}
+function renderMonthSummary(){let a=0,b=0,done=0,checks=0,days=new Date(2027,currentMonth+1,0).getDate();for(let d=1;d<=days;d++){let k=dateKey(2027,currentMonth,d),v=data[k]||{};if(v.ineu){a+=15000;checks++}if(v.me){b+=amount("me",k);checks++}if(v.ineu||v.me)done++} $("mIneu").textContent=rupiah(a);$("mMe").textContent=rupiah(b);$("mAll").textContent=rupiah(a+b);$("mDone").textContent=done+" / "+days;$("mPending").textContent=(days-done)+" hari";$("mChecks").textContent=checks}
+function renderHistory(){let u=$("historyUser").value,m=$("historyMonth").value,rows=[];Object.entries(data).forEach(([date,v])=>{let month=Number(date.slice(5,7))-1;if(m!=="all"&&month!==Number(m))return;["ineu","me"].forEach(key=>{if(v[key]&&(u==="all"||u===key))rows.push({user:USERS[key].name,date,amount:amount(key,date),updated:v[key+"Updated"]||v.updated||"—"})})});rows.sort((a,b)=>b.date.localeCompare(a.date));$("historyBody").innerHTML=rows.length?rows.map(r=>`<tr><td>${r.user}</td><td>${r.date}</td><td>${rupiah(r.amount)}</td><td>${r.updated}</td></tr>`).join(""):`<tr><td colspan="4">Belum ada data tabungan sesuai filter.</td></tr>`}
+function refresh(){renderDashboard();renderCalendar();renderHistory()}
+function jsonp(url,timeout=12000){return new Promise((resolve,reject)=>{let cb="cb_"+Date.now()+"_"+Math.floor(Math.random()*10000),script=document.createElement("script"),timer=setTimeout(()=>{cleanup();reject(new Error("Timeout. Periksa URL deployment dan koneksi."))},timeout);function cleanup(){clearTimeout(timer);delete window[cb];script.remove()}window[cb]=r=>{cleanup();resolve(r)};script.onerror=()=>{cleanup();reject(new Error("Tidak dapat menghubungi Apps Script."))};script.src=url+(url.includes("?")?"&":"?")+"callback="+cb;document.body.appendChild(script)})}
+function loadStoredSettings(){try{const u=localStorage.getItem(STORAGE_KEYS.url)||"";const c=localStorage.getItem(STORAGE_KEYS.code)||"";const p=localStorage.getItem(STORAGE_KEYS.profile)||"";if(u)$("apiUrl").value=u;if(c)$("accessCode").value=c;if(p)applyProfileUI(p);}catch(_){}}
+function saveStoredSettings(){const c=config();if(!c.url||!c.code)return false;try{localStorage.setItem(STORAGE_KEYS.url,c.url);localStorage.setItem(STORAGE_KEYS.code,c.code);}catch(_){}return true;}
+function resetStoredSettings(){try{localStorage.removeItem(STORAGE_KEYS.url);localStorage.removeItem(STORAGE_KEYS.code);}catch(_){}$("apiUrl").value="";$("accessCode").value="";data={};history=[];setStatus("Koneksi direset — silakan atur ulang koneksi");refresh();toast("URL & kode akses telah dihapus dari perangkat ini");}
+function config(){return {url:$("apiUrl").value.trim(),code:$("accessCode").value.trim()}}
+async function api(action,extra={}){let c=config();if(!c.url||!c.code)throw new Error("Isi URL Web App dan kode akses terlebih dahulu.");let q=new URLSearchParams({action,code:c.code,...extra});return await jsonp(c.url+"?"+q.toString())}
+async function loadData(silent=false){try{if(!silent)setStatus("Menyinkronkan...");let r=await api("get");if(!r.ok)throw new Error(r.error||"Server menolak permintaan.");data=r.data||{};history=r.history||[];lastSync=Date.now();setStatus("Tersinkronisasi","ok");refresh()}catch(e){setStatus("Koneksi terputus","bad");if(!silent)toast(e.message)}}
+async function saveCheck(date,user,value,input){if(busy)return;busy=true;input.disabled=true;setStatus("Menyinkronkan...");try{let r=await api("set",{date,user,value:value?"1":"0"});if(!r.ok)throw new Error(r.error||"Gagal menyimpan.");data=r.data||data;history=r.history||history;setStatus("Tersinkronisasi","ok");refresh();toast(value?"Tabungan tersimpan ♡":"Centang tabungan dibatalkan")}catch(e){input.checked=!value;setStatus("Koneksi terputus","bad");toast("Belum tersimpan: "+e.message)}finally{busy=false;renderCalendar()}}
+function setup(){MONTHS.forEach((m,i)=>{let o=document.createElement("option");o.value=i;o.textContent=m+" 2027";$("monthSelect").appendChild(o);let h=document.createElement("option");h.value=i;h.textContent=m;$("historyMonth").appendChild(h)});$("monthSelect").value=currentMonth;$("monthSelect").onchange=()=>{currentMonth=Number($("monthSelect").value);renderCalendar();renderMonthSummary()};$("prev").onclick=()=>{currentMonth=Math.max(0,currentMonth-1);$("monthSelect").value=currentMonth;renderCalendar();renderMonthSummary()};$("next").onclick=()=>{currentMonth=Math.min(11,currentMonth+1);$("monthSelect").value=currentMonth;renderCalendar();renderMonthSummary()};$("saveSettings").onclick=async()=>{if(!saveStoredSettings()){toast("Isi URL Web App dan kode akses terlebih dahulu.");return;}setStatus("Menyinkronkan...");const ok=await loadData();if(ok)toast("Pengaturan tersimpan & tersinkronisasi ♡");};$("testBtn").onclick=()=>loadData();$("resetSettings").onclick=()=>{if(confirm("Hapus URL & kode akses yang tersimpan di browser ini?"))resetStoredSettings()};$("refreshBtn").onclick=()=>loadData();$("historyRefresh").onclick=renderHistory;$("historyUser").onchange=renderHistory;$("historyMonth").onchange=renderHistory;loadStoredSettings();refresh();if(config().url&&config().code)loadData(true)}
+$("switchProfile").onclick=()=>{$("profileGate").style.display="flex"};
+setup();setInterval(()=>{if(config().url&&config().code&&!busy)loadData(true)},5000);
+</script>
+</body></html>
